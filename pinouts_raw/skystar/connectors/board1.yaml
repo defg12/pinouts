@@ -1,0 +1,513 @@
+
+pins:
+  # Connector A
+  - pin: A1
+    id: E5
+    class: outputs
+    ts_name: Tacho 12v (E5)
+    type: ls
+    function: Tachometer 
+
+  - pin: A2
+    id: E6
+    class: outputs
+    ts_name: Fan (E6) Diode 
+    type: ls
+    function: Fan
+  
+  - pin: A3  
+    id: E4
+    class: outputs
+    ts_name: Boost (E4)
+    type: ls
+    function: Boost control
+  
+  - pin: A4
+    id: E2
+    class: outputs
+    ts_name: VVT (E2)
+    type: ls
+    function: Variable valve timing
+
+  - pin: A5
+    id: D13
+    class: outputs
+    ts_name: Injector 4 (D13)
+    type: Inj
+    function: Injector 4
+
+  - pin: A6
+    id: D12
+    class: outputs
+    ts_name: Injector 3 (D12)
+    type: Inj
+    function: Injector 3
+   
+  - pin: A7 
+    id: D15
+    class: outputs
+    ts_name: Injector 2 (D15)
+    type: Inj
+    function: Injector 2   
+
+  - pin: A8
+    id: D14
+    class: outputs
+    ts_name: Injector 4 (D14)
+    type: Inj
+    function: Injector 4
+  
+  - pin: A9
+    id: [E0, E0]
+    class: [switch_inputs, event_inputs]
+    ts_name: Launch (E0) 100nF
+    type: din
+    function: Switch
+  
+  - pin: A10   
+    id: [E1, E1]
+    class: [switch_inputs, event_inputs]
+    ts_name: Input 1 (E1) 100nF
+    type: din
+    function: Switch
+
+  - pin: A11
+    type: vr
+    function: Trigger 1 VR-    
+  
+  - pin: A12
+    id: B5
+    class: event_inputs
+    ts_name: VR (B5) 
+    type: vr
+    function: Trigger 1 VR+
+  
+  - pin: A13
+    function: Ground Injectors
+    type: gnd
+    color: black  
+  
+  - pin: A14
+    function: Flyback
+    type: 12v
+    color: red
+  
+  - pin: A15  
+    id: E3
+    class: outputs
+    ts_name: FP (E3) Diode 
+    type: ls
+    function: Fuel pump
+  
+  - pin: A16 
+    id: D11
+    class: outputs
+    ts_name: O2 Heater (D11)
+    type: ls
+    function: Lambda heater
+ 
+  # Connector B
+  - pin: B1
+    id: EFI_ADC_11
+    class: analog_inputs
+    ts_name: ADC 2 P (C1)  
+    type: av
+    function: Spare Pressure Input
+    
+  - pin: B2
+    id: EFI_ADC_15
+    class: analog_inputs
+    ts_name: IAT (C5)
+    type: at
+    function: Inlet air temp
+    
+  - pin: B3
+    id: EFI_ADC_3
+    class: analog_inputs
+    ts_name: MAP (A3)
+    type: av
+    function: Manifold pressure
+    
+  - pin: B4
+    id: EFI_ADC_2
+    class: analog_inputs
+    ts_name: Oil P (A2)
+    type: av
+    function: Oil pressure
+    
+  - pin: B5
+    id: EFI_ADC_0
+    class: analog_inputs
+    ts_name: CLT (A0)
+    type: at
+    function: Coolant temp
+    
+  - pin: B6
+    function: +5V Ref Out
+    type: 5v
+    color: red
+
+  - pin: B7
+    type: can
+    function: Can High
+  
+  - pin: B8
+    type: can
+    function: Can Low
+
+  - pin: B9 
+    id: EFI_ADC_12
+    class: analog_inputs
+    ts_name: ADC 2 T (C2)
+    type: at
+    function: Spare Temp Input 
+
+  - pin: B10
+    function: +12V
+    type: 12v
+    color: red
+
+  - pin: B11
+    function: Digital Ground
+    type: gnd
+    color: black
+
+  - pin: B12
+    id: EFI_ADC_10
+    class: analog_inputs
+    ts_name: ADC 1 T (C0)
+    type: at
+    function: Spare Temp Input
+
+  - pin: B13
+    id: [B8, B8]
+    class: [switch_inputs, event_inputs]
+    ts_name: Input 2 (B8) 10nF
+    type: din
+    function: Switch
+
+  - pin: B14
+    function: Spare
+    type: selectable    
+
+  - pin: B15
+    function: Analog Ground Out
+    type: gnd
+    color: black
+  
+  - pin: B16
+    function: Analog Ground Out
+    type: gnd
+    color: black
+
+  - pin: B17
+    id: EFI_ADC_1
+    class: analog_inputs
+    ts_name: TPS (A1)
+    type: av
+    function: Throttle position
+    
+  - pin: B18
+    id: EFI_ADC_14
+    class: analog_inputs
+    ts_name: Lambda (C4)
+    type: av
+    function: AFR 
+
+  - pin: B19
+    id: EFI_ADC_9
+    class: analog_inputs
+    ts_name: ADC 1 P (B1)
+    type: av
+    function: Spare Pressure Input
+
+  - pin: B20
+    id: [B4, B4]
+    class: [switch_inputs, event_inputs]
+    ts_name: Trigger 2 (B4) 1nF
+    type: hall
+    function: Trigger 2 Hall
+ 
+  # Connector C 
+  - pin: C1
+    type: 12v
+    function: Power supply 12v
+
+  - pin: C2
+    type: gnd
+    function: Ground
+  
+  - pin: C3
+    id: B11
+    class: outputs
+    ts_name: Aux Out 2 (B11)
+    type: ls
+    function: Spare Out
+
+  - pin: C4
+    id: [B9, B9]
+    class: [switch_inputs, event_inputs]
+    ts_name: Input 3 (B9) 1nF 
+    type: din
+    function: VSS
+
+  - pin: C5
+    type: gnd
+    function: Ground Ignition
+
+  - pin: C6
+    id: E9
+    class: outputs
+    ts_name: Coil 4 (E9)
+    type: ign
+    function: Ignition 4    
+
+  - pin: C7
+    id: E11
+    class: outputs
+    ts_name: Coil 3 (E11)
+    type: ign
+    function: Ignition 3    
+
+  - pin: C8
+    id: E14
+    class: outputs
+    ts_name: Coil 1 (E14)
+    type: ign
+    function: Ignition 1    
+     
+  - pin: C9
+    id: E13
+    class: outputs
+    ts_name: Coil 2 (E13)
+    type: ign
+    function: Ignition 2    
+
+  - pin: C10  
+    id: E15
+    class: outputs
+    ts_name: Aux Out 1 (E15)
+    type: ls
+    function: Spare Out
+  
+  - pin: C11
+    type: etb
+    function: ETB Motor -
+  
+  - pin: C12
+    type: etb
+    function: ETB Motor +
+    
+  # Internal  
+  - id: EFI_ADC_8
+    class: analog_inputs
+    ts_name: Batt Ref (B0)
+    type: av
+    function: Battery reference
+
+  - id: D7
+    class: outputs
+    ts_name: ETB DIR (D7)
+    type: etb
+    function: ETB Dir
+  
+  - id: C6
+    class: outputs
+    ts_name: ETB PWM (C6)
+    type: etb
+    function: ETB control
+    
+  - id: B6
+    class: outputs
+    ts_name: ETB DIS (B6)
+    type: etb
+    function: ETB Enable/Disable
+  
+#  - id: EFI_ADC_10
+#    class: analog_inputs
+#    ts_name: ADC 1 T (C0)
+#    type: at
+#    function: Spare Temp Input
+    
+#  - id: EFI_ADC_12
+#    class: analog_inputs
+#    ts_name: ADC 2 T (C2)
+#    type: at
+#    function: Spare Temp Input
+  
+#  - id: [B8, B8]
+#    class: [switch_inputs, event_inputs]
+#    ts_name: Input 2 (B8) 10nF
+#    type: din
+#    function: Switch
+     
+# - id: [B9, B9]
+#    class: [switch_inputs, event_inputs]
+#    ts_name: Input 3 (B9) 1nF 
+#    type: din
+#    function: VSS
+  
+#  - id: B11
+#    class: outputs
+#    ts_name: Aux Out 2 (B11)
+#    type: ls
+#    function: Spare Out
+    
+# - id: B10
+#   class: outputs
+#   ts_name: Aux Out 1 (B12)
+#    type: ls
+#    function: Spare Out
+
+info:
+  title: SkyStar STM32F407 Pro
+  name: SkyStar Headers
+  cid: skystar_f407
+  directory: skystar
+  image:
+    file: Connectors.png
+  pins:
+    - pin: A1
+      x: 642
+      y: 56
+    - pin: A2
+      x: 608
+      y: 56
+    - pin: A3
+      x: 573
+      y: 56
+    - pin: A4
+      x: 538
+      y: 56
+    - pin: A5
+      x: 505
+      y: 56
+    - pin: A6
+      x: 470
+      y: 56
+    - pin: A7
+      x: 435
+      y: 56
+    - pin: A8
+      x: 401
+      y: 56
+    - pin: A9
+      x: 401
+      y: 91
+    - pin: A10
+      x: 435
+      y: 91
+    - pin: A11
+      x: 470
+      y: 91
+    - pin: A12
+      x: 505
+      y: 91
+    - pin: A13
+      x: 538
+      y: 91
+    - pin: A14
+      x: 573
+      y: 91
+    - pin: A15
+      x: 608
+      y: 91
+    - pin: A16
+      x: 642
+      y: 91
+    - pin: B1
+      x: 344
+      y: 56
+    - pin: B2
+      x: 309
+      y: 56
+    - pin: B3
+      x: 274
+      y: 56
+    - pin: B4
+      x: 240
+      y: 56
+    - pin: B5
+      x: 205
+      y: 56
+    - pin: B6
+      x: 171
+      y: 56
+    - pin: B7
+      x: 136
+      y: 56
+    - pin: B8
+      x: 101
+      y: 56
+    - pin: B9
+      x: 66
+      y: 56
+    - pin: B10
+      x: 32
+      y: 56
+    - pin: B11
+      x: 32
+      y: 91
+    - pin: B12
+      x: 66
+      y: 91
+    - pin: B13
+      x: 101
+      y: 91
+    - pin: B14
+      x: 136
+      y: 91
+    - pin: B15
+      x: 171
+      y: 91
+    - pin: B16
+      x: 205
+      y: 91
+    - pin: B17
+      x: 240
+      y: 91
+    - pin: B18
+      x: 274
+      y: 91
+    - pin: B19
+      x: 309
+      y: 91
+    - pin: B20
+      x: 344
+      y: 91
+    - pin: C1
+      x: 923
+      y: 45
+    - pin: C2
+      x: 880
+      y: 45
+    - pin: C3
+      x: 840
+      y: 45
+    - pin: C4
+      x: 798
+      y: 45
+    - pin: C5
+      x: 756
+      y: 45
+    - pin: C6
+      x: 715
+      y: 45
+    - pin: C7
+      x: 715
+      y: 88
+    - pin: C8
+      x: 756
+      y: 88
+    - pin: C9
+      x: 798
+      y: 88
+    - pin: C10
+      x: 840
+      y: 88
+    - pin: C11
+      x: 880
+      y: 88
+    - pin: C12
+      x: 923
+      y: 88

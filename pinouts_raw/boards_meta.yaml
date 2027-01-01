@@ -1,0 +1,6 @@
+data:
+  skystar:
+    files:
+    - skystar/connectors/board1.yaml
+    sha: f817168cf8d8b93a6385efd3ae17b37176e88b91369343353250090436533dd7
+    zip_file: skystar.zip
